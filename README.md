@@ -1,5 +1,7 @@
 # Cassette Brick
-<img width="3000" height="4000" alt="20261215_221812" src="https://github.com/user-attachments/assets/3781039a-062b-4f40-a0a8-10972dae3168" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/319bca20-6688-446b-85ac-f6264ce2e8af" width="320">
+</p>
 
 **TrimUI Brick Pro · StockOS ARM64 · Tiếng Việt / English**
 
