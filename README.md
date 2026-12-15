@@ -1,4 +1,5 @@
 # Cassette Brick
+<img width="3000" height="4000" alt="20261215_221812" src="https://github.com/user-attachments/assets/3781039a-062b-4f40-a0a8-10972dae3168" />
 
 **TrimUI Brick Pro · StockOS ARM64 · Tiếng Việt / English**
 
@@ -41,6 +42,16 @@ Play your music from a microSD card or use your Brick Pro as a Bluetooth receive
 | ↑ ↓ / ← → | Âm lượng / tua | Volume / seek |
 | START | Cài đặt | Settings |
 
+## ❤️ Support the Project
+
+Cassette Brick is a free passion project.
+If you enjoy using it, consider supporting its development.
+
+| 🇻🇳 Bank Transfer | 🌎 PayPal | ☕ Gank |
+| :---: | :---: | :---: |
+| <img src="assets/donate/bank.png" width="150"> | <img src="assets/donate/paypal.png" width="150"> | <img src="assets/donate/gank.png" width="150"> |
+
+**Thank you for keeping the cassette spinning! 📼**
 ## Credits
 
 Independent community project for TrimUI Brick Pro. Cassette and interface artwork from Casse-o-player and its model packs. Startup animation from The Simpsons via GIPHY. Bluetooth receiver adapted from BrickCast. Third-party artwork and trademarks belong to their respective owners. See the bundled notices and licenses.
