@@ -2,7 +2,7 @@
 
 **TrimUI Brick Pro · StockOS ARM64 · Tiếng Việt / English**
 
-[**Tải bản cài đặt / Download 0.12.2**](https://github.com/Bigfjsh/Cassette-Brick/releases/download/v0.12.2/Cassette-Brick-0.12.2-StockOS-Install.zip) · [All releases](https://github.com/Bigfjsh/Cassette-Brick/releases)
+[**Tải bản cài đặt / Download 0.12.3**](https://github.com/Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI/releases/download/v0.12.3/Cassette-Brick-0.12.3-StockOS-Install.zip) · [All releases](https://github.com/Bigfjsh/Cassette_Brick-M.PlayerApp-TRIMUI/releases)
 
 Play your music from a microSD card or use your Brick Pro as a Bluetooth receiver. Pick a cassette, watch the reels and VU meters, and turn the right stick to scroll through your tracks.
 
@@ -16,7 +16,7 @@ Play your music from a microSD card or use your Brick Pro as a Bluetooth receive
 
 **Cập nhật** · Thoát app, sao lưu thư mục `cassette-brick` rồi chép đè các tệp mới. Giữ lại `state/` và `settings.ini` của bạn.
 
-**Nhận nhạc Bluetooth** · Bật Bluetooth trong MainUI. Vào **START → Cài đặt → Nguồn phát → A**. Nhấn **X** ở bảng chờ để mở ghép đôi trong hai phút. Chọn **Cassette Brick** trên điện thoại hoặc PC. Nếu có mã, chỉ xác nhận ở hai đầu khi cả sáu số khớp. Hạ âm lượng trước khi phát vì hai chế độ dùng chung âm lượng trong app.
+**Nhận nhạc Bluetooth** · Bật Bluetooth trong MainUI. Vào **START → Cài đặt → Nguồn phát → A**. Nhấn **X** ở bảng chờ để mở ghép đôi trong hai phút. Chọn **Cassette Brick** trên điện thoại hoặc PC. Nếu có mã, chỉ xác nhận ở hai đầu khi cả sáu số khớp. Xoay analog phải hoặc nhấn ↑/↓ để hạ âm lượng trước khi phát. Khi đang nhận nhạc, nhấn **SELECT** hoặc **L2** để mở lại núm chỉnh. Hai chế độ dùng chung âm lượng trong app.
 
 ## Installation
 
@@ -26,7 +26,7 @@ Play your music from a microSD card or use your Brick Pro as a Bluetooth receive
 
 **Updating** · Exit the app and back up the `cassette-brick` folder before merging files. Keep your existing `state/` and `settings.ini`.
 
-**Bluetooth receiver** · Enable Bluetooth in MainUI. Select **START → Settings → Audio source → A**. Press **X** on the waiting screen to open a two-minute pairing window. Select **Cassette Brick** on your phone or PC. If prompted, confirm on both devices only when all six digits match. Lower the volume before playback. Both modes share the app volume.
+**Bluetooth receiver** · Enable Bluetooth in MainUI. Select **START → Settings → Audio source → A**. Press **X** on the waiting screen to open a two-minute pairing window. Select **Cassette Brick** on your phone or PC. If prompted, confirm on both devices only when all six digits match. Turn the right stick or press ↑/↓ to lower the volume before playback. During streaming, press **SELECT** or **L2** to reopen the dial. Both modes share the app volume.
 
 ## Phím màn phát · Local playback
 
