@@ -56,4 +56,4 @@ If you enjoy using it, consider supporting its development.
 **Thank you for keeping the cassette spinning! 📼**
 ## Credits
 
-Independent community project for TrimUI Brick Pro. Cassette and interface artwork from Casse-o-player and its model packs. Startup animation from The Simpsons via GIPHY. Bluetooth receiver adapted from BrickCast. Third-party artwork and trademarks belong to their respective owners. See the bundled notices and licenses.
+Independent community project for TrimUI Brick Pro.
